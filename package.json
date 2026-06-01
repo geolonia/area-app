@@ -14,6 +14,6 @@
     "@mapbox/mapbox-gl-draw": "^1.1.1",
     "@turf/area": "^6.0.1",
     "babel-polyfill": "^6.26.0",
-    "parcel": "^1.12.3"
+    "parcel": "^2.16.4"
   }
 }
